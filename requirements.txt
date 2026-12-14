@@ -1,0 +1,7 @@
+Pillow
+matplotlib
+numpy
+pandas
+scikit-learn
+ipywidgets
+pytest
